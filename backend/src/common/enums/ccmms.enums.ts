@@ -1,0 +1,43 @@
+export enum UserRole {
+  USER = 'USER',
+  ADMIN = 'ADMIN',
+  TECHNICIAN = 'TECHNICIAN',
+}
+
+export enum ComplaintStatus {
+  SUBMITTED = 'SUBMITTED',
+  UNDER_REVIEW = 'UNDER_REVIEW',
+  NEEDS_INFORMATION = 'NEEDS_INFORMATION',
+  ASSIGNED = 'ASSIGNED',
+  IN_PROGRESS = 'IN_PROGRESS',
+  ON_HOLD = 'ON_HOLD',
+  RESOLVED = 'RESOLVED',
+  CLOSED = 'CLOSED',
+  REJECTED = 'REJECTED',
+}
+
+export enum JobState {
+  PENDING = 'PENDING',
+  ACTIVE = 'ACTIVE',
+  COMPLETED = 'COMPLETED',
+  DECLINED = 'DECLINED',
+  ENDED = 'ENDED',
+}
+
+export enum NoteType {
+  PROGRESS = 'PROGRESS',
+  HOLD = 'HOLD',
+  RESUME = 'RESUME',
+  COMPLETION = 'COMPLETION',
+}
+
+export enum Visibility {
+  RESIDENT_VISIBLE = 'RESIDENT_VISIBLE',
+  STAFF_ONLY = 'STAFF_ONLY',
+}
+
+export enum ReopenDecision {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  DENIED = 'DENIED',
+}
