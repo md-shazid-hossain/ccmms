@@ -56,7 +56,6 @@ const buttonVariants = cva(
 // Export reusable ButtonProps type
 export type ButtonProps = ButtonPrimitive.Props &
   VariantProps<typeof buttonVariants>;
-
 function Button({
   className,
   variant = "default",
@@ -71,5 +70,4 @@ function Button({
     />
   );
 }
-
 export { Button, buttonVariants };
